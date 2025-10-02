@@ -1,11 +1,11 @@
-# 📦 Dockerfile Jupyter
+# Dockerfile Jupyter
 
 Um container Docker simples baseado em Ubuntu 22.04 para rodar projetos com Jupyter Notebook no VSCode ou em qualquer ambiente local.
 
 
 ---
 
-## 🚀 O que esse container tem?
+## O que esse container tem?
 
 Este container vem com:
 
@@ -17,9 +17,9 @@ Este container vem com:
 
 ---
 
-## 🛠️ Como usar
+## Como usar
 
-### 1. 🔧 Construir a imagem
+### 1. Construir a imagem
 
 Execute o script `build.sh`:
 
